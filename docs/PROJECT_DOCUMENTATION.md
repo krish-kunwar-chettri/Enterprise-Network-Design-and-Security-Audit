@@ -93,7 +93,7 @@ It also reinforced the importance of validating a design rather than relying onl
 ## 6. Project files
 
 - `../packet-tracer/Combined-Floors-Topology.pkt` — Cisco Packet Tracer simulation.
-- `../screenshots/` — selected diagrams and evidence from the implementation and lab testing.
+- `../screenshots/README.md` — screenshot gallery with captions for the network design, configuration and lab-testing evidence.
 - `../README.md` — repository overview.
 
 Open the `.pkt` file with Cisco Packet Tracer. The security testing described in this document was performed only in a controlled, authorised lab environment.
