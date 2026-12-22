@@ -14,6 +14,12 @@ The proposed network supports 60 workstations distributed across three departmen
 
 The project also involved evaluating network vulnerabilities, conducting penetration testing and proposing appropriate security remediation measures.
 
+## Network Topology
+
+The proposed network uses a hierarchical star architecture with departmental segmentation and a central Layer 3 switching layer.
+
+![Multi-floor enterprise network topology](screenshots/network-topology.png)
+
 ## Network Architecture
 
 The proposed network incorporates:
@@ -63,13 +69,10 @@ Recommended remediation measures included:
 
 See [the concise project documentation](docs/PROJECT_DOCUMENTATION.md) for the network design, implementation approach, testing tools, findings and remediation summary.
 
-## Repository Contents
+## Project Files
 
-- `docs/` — Concise project documentation.
-- [`packet-tracer/Combined-Floors-Topology.pkt`](packet-tracer/Combined-Floors-Topology.pkt) — Cisco Packet Tracer network simulation.
-- `screenshots/` — Selected network design and security testing evidence (to be added).
-
-Open the `.pkt` file using Cisco Packet Tracer.
+- [Cisco Packet Tracer simulation](packet-tracer/Combined-Floors-Topology.pkt) — open with Cisco Packet Tracer.
+- [Screenshot gallery](screenshots/README.md) — selected topology, configuration and security-testing evidence.
 
 ## Contributors
 
