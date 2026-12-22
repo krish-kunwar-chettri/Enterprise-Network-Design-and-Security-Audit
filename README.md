@@ -66,10 +66,10 @@ See [the concise project documentation](docs/PROJECT_DOCUMENTATION.md) for the n
 ## Repository Contents
 
 - `docs/` — Concise project documentation.
-- `packet-tracer/` — Cisco Packet Tracer network simulation (being added).
-- `screenshots/` — Selected network design and security testing evidence (being added).
+- [`packet-tracer/Combined-Floors-Topology.pkt`](packet-tracer/Combined-Floors-Topology.pkt) — Cisco Packet Tracer network simulation.
+- `screenshots/` — Selected network design and security testing evidence (to be added).
 
-The Packet Tracer simulation is intended to be opened using Cisco Packet Tracer.
+Open the `.pkt` file using Cisco Packet Tracer.
 
 ## Contributors
 
