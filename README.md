@@ -59,13 +59,17 @@ Recommended remediation measures included:
 - Applying Windows security patches and disabling SMBv1.
 - Implementing firewall restrictions against unnecessary traffic.
 
+## Project Documentation
+
+See [the concise project documentation](docs/PROJECT_DOCUMENTATION.md) for the network design, implementation approach, testing tools, findings and remediation summary.
+
 ## Repository Contents
 
 - `docs/` — Concise project documentation.
-- `packet-tracer/` — Cisco Packet Tracer network simulation.
-- `screenshots/` — Network design and security testing evidence.
+- `packet-tracer/` — Cisco Packet Tracer network simulation (being added).
+- `screenshots/` — Selected network design and security testing evidence (being added).
 
-The Packet Tracer project can be opened using Cisco Packet Tracer.
+The Packet Tracer simulation is intended to be opened using Cisco Packet Tracer.
 
 ## Contributors
 
